@@ -187,7 +187,6 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
 </section>
 <section id="research">
   <h2>Research</h2>
-  <p class="intro">My research at the SETH Lab focuses on automated processor security verification, hardware fuzzing, and AI-assisted RTL repair.</p>
   <ul class="entry-list">
     <li class="entry"><h3>Hardware Security &amp; LLM-Assisted Verification</h3><p>Use RISC-V ISA and security requirements to guide RTL analysis, generate signal-resolved cover properties, and validate potential defects with formal verification and simulation.</p></li>
     <li class="entry"><h3>Automated RTL Repair &amp; Physical Design</h3><p>Develop workflows that translate bug reports into candidate RTL patches, verify the repairs, and evaluate power, performance and area using matched design flows.</p></li>
@@ -213,7 +212,7 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
   <ul class="entry-list">
     <li class="entry project"><h3>LLM-Based RTL Repair and Physical Design Evaluation for RISC-V Cores</h3><div class="meta">Nov 2026 – Present</div><p>Built an LLM-assisted workflow to convert bug reports into candidate RTL fixes, using TinyRISCV as the initial validation target before extending the flow to other cores.</p><ul class="detail-list"><li>Repaired four TinyRISCV defects and passed 16 targeted regressions and 47 ISA tests.</li><li>Proved 15 repair-specific assertions in Cadence JasperGold under documented assumptions.</li><li>In matched OpenROAD runs against the original RTL, measured 0.51% lower area and 0.133 ns better slack.</li></ul><div class="topics">RISC-V, Python, JasperGold, OpenROAD, physical design</div></li>
     <li class="entry project"><h3>LLM-Based Processor Vulnerability Discovery</h3><div class="meta">Jun – Nov 2026</div><p>Analyzed 27 RISC-V cores, using AST-guided RTL traversal and specification rules to identify potential vulnerabilities. Validated candidates through signal-resolved SystemVerilog cover properties, formal checking and simulation.</p><ul class="detail-list"><li>Identified 137 previously unknown bugs and submitted witness-backed reports.</li><li>Received 37 developer confirmations.</li></ul><div class="topics">LLMs, RISC-V, SystemVerilog, hardware security, formal verification</div></li>
-    <li class="entry project"><h3>FPGA-Accelerated RISC-V Processor Fuzzing</h3><div class="meta">Aug 2026 – Present | Navy SCALE Fellowship</div><p>Built FPGA fuzzing logic and host-to-FPGA communication for a Rocket-core testbench.</p><ul class="detail-list"><li>Measured a 15× speedup over Synopsys VCS on the same 1,000-cycle Rocket-core workload.</li></ul><div class="topics">FPGA, RISC-V, Rocket, VCS, hardware fuzzing</div></li>
+    <li class="entry project"><h3>FPGA-Accelerated RISC-V Processor Fuzzing</h3><div class="meta">Aug 2026 – Present</div><p>Built FPGA fuzzing logic and host-to-FPGA communication for a Rocket-core testbench.</p><ul class="detail-list"><li>Measured a 15× speedup over Synopsys VCS on the same 1,000-cycle Rocket-core workload.</li></ul><div class="topics">FPGA, RISC-V, VCS, hardware fuzzing</div></li>
     <li class="entry project"><h3>FinFET Phase-Locked Oscillator</h3><div class="meta">Aug 2025 – Oct 2026</div><p>Designed a FinFET oscillator that reached 3 GHz in circuit simulation. Completed schematic and physical layout in Cadence Virtuoso, passing DRC and LVS, and evaluated phase noise, lock time and power using HSPICE and WaveView.</p><div class="topics">FinFET, Cadence Virtuoso, HSPICE, WaveView</div></li>
     <li class="entry project"><h3>In-Memory Computing Accelerator Design</h3><div class="meta">Jan – May 2026</div><p>Defined an in-memory computing architecture for parallel multiply-accumulate operations, built preliminary Virtuoso and SPICE models, and established power, latency and accuracy metrics.</p><div class="topics">Computer architecture, in-memory computing, SPICE, Virtuoso</div></li>
     <li class="entry project"><h3>Digital Lock System</h3><div class="meta">Jan – May 2025</div><p>Implemented a gate-level Verilog digital lock from a finite-state-machine design, simulated custom gates and flip-flops in Cadence Virtuoso, and analyzed circuit timing in WaveView.</p><div class="topics">Verilog, digital logic, circuit simulation</div></li>
@@ -222,7 +221,7 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
 <section id="personal" class="personal-section">
   <h2>Personal</h2>
   <article class="personal-story">
-    <h3>Flying</h3>
+    <h3>Aviation</h3>
     <p>I earned my Private Pilot Certificate at the age of 17, completing my student pilot training in under seven weeks. Aviation is one of my interests outside engineering.</p>
   </article>
   <article class="personal-story">
