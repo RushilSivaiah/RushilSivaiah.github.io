@@ -109,6 +109,11 @@ p {margin-bottom:12px}
 .skills div:last-child {border-bottom:0}
 .skills dt {font-weight:650;font-size:14px}
 .skills dd {margin:0;font-size:14px;color:var(--muted)}
+.personal-section .personal-story {padding:0 0 27px;margin:0 0 27px;border-bottom:1px solid var(--line)}
+.personal-section .personal-story:last-child {border:0;padding-bottom:0;margin-bottom:0}
+.personal-section .personal-story h3 {font-size:21px;font-weight:650;margin:0 0 9px}
+.personal-section .personal-story p {max-width:66ch;line-height:1.75;margin:0}
+@media(max-width:780px) {.personal-section .personal-story {padding-bottom:20px;margin-bottom:20px}.personal-section .personal-story h3 {font-size:19px}}
 footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:12px}
 [data-theme=dark] {color-scheme:dark;--bg:#202326;--page:#282c30;--text:#ecedef;--heading:#f0f1f2;--muted:#bfc6cb;--line:#484e53;--accent:#e19a9a;--link:#f1b5b5;--focus:#f1b5b5;--soft:#373033;--profile:#393e42}
 @media(max-width:1230px) {.shell {margin:22px 30px 35px}.layout {padding:34px 36px 40px;gap:31px;grid-template-columns:220px minmax(0,1fr)}}
@@ -130,8 +135,7 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
     <a href="#repositories">Repositories</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
-    <a href="#leadership">Leadership</a>
-    <a href="#skills">Skills</a>
+    <a href="#personal">Personal</a>
   </nav>
 </header>
 <div class="layout">
@@ -203,10 +207,6 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
   <div class="experience-entry"><div class="date">Jun 2026 – Present</div><div><h3>Graduate Research Assistant</h3><p class="org">Secure and Trustworthy Hardware Lab, Texas A&amp;M University</p><ul class="detail-list"><li>Led LLM-assisted analysis of open-source RISC-V RTL against ISA security and correctness requirements.</li><li>Built hierarchy-guided RTL traversal and skeptic review to localize candidate bugs.</li><li>Generated signal-resolved SystemVerilog cover properties, checked reachability in JasperGold, and converted formal witnesses into simulation triggers and evidence-backed reports.</li></ul></div></div>
   <div class="experience-entry"><div class="date">May 2025 – May 2026</div><div><h3>Undergraduate Researcher</h3><p class="org">Nano Meter Research Lab, UT Dallas</p><ul class="detail-list"><li>Designed a FinFET phase-locked oscillator in Cadence Virtuoso with simulated operation at 3 GHz.</li><li>Completed the physical layout and passed design-rule checking (DRC) and layout-versus-schematic (LVS) checks.</li><li>Evaluated phase, timing, and power trade-offs using HSPICE and WaveView.</li></ul></div></div>
   <div class="experience-entry"><div class="date">Jun – Jul 2025</div><div><h3>Hardware Design Engineer Intern</h3><p class="org">Smart SOC</p><ul class="detail-list"><li>Formally checked RISC-V fetch, decode, and CSR RTL against ISA and privilege requirements.</li><li>Diagnosed violations using model checking and waveforms, and reported evidence to the design team.</li></ul></div></div>
-  <h3 class="experience-subheading">Teaching &amp; Student Support</h3>
-  <div class="experience-entry"><div class="date">Aug 2025 – May 2026</div><div><h3>Residential and Peer Advisor</h3><p class="org">The University of Texas at Dallas</p><p>Advised over 40 residents, supported students transitioning to college, and helped mediate residence-hall disputes.</p></div></div>
-  <div class="experience-entry"><div class="date">Aug – Dec 2025</div><div><h3>Digital Logic Grader</h3><p class="org">The University of Texas at Dallas</p><p>Graded coursework for 90 Digital Logic students and held office hours to explain course concepts.</p></div></div>
-  <div class="experience-entry"><div class="date">Jan 2024 – May 2026</div><div><h3>Tutor</h3><p class="org">The University of Texas at Dallas</p><p>Tutored more than 100 students in Digital Logic, VLSI Design, and Computer Architecture.</p></div></div>
 </section>
 <section id="projects">
   <h2>Selected Projects</h2>
@@ -219,23 +219,20 @@ footer {border-top:1px solid var(--line);padding:18px 40px;display:flex;justify-
     <li class="entry project"><h3>Digital Lock System</h3><div class="meta">Jan – May 2025</div><p>Implemented a gate-level Verilog digital lock from a finite-state-machine design, simulated custom gates and flip-flops in Cadence Virtuoso, and analyzed circuit timing in WaveView.</p><div class="topics">Verilog, digital logic, circuit simulation</div></li>
   </ul>
 </section>
-<section id="leadership">
-  <h2>Leadership &amp; Service</h2>
-  <div class="experience-entry"><div class="date">2025 – 2026</div><div><h3>President, IEEE Student Branch</h3><p class="org">The University of Texas at Dallas</p><ul class="detail-list"><li>Raised more than $20,000 and grew student-branch attendance more than 20-fold.</li><li>Organized IEEE UTD’s general meeting, ranked first among student chapters in attendance.</li><li>Helped launch a school-funded engineering tutoring center with over 1,500 first-year visits.</li></ul></div></div>
-  <div class="experience-entry"><div class="date">2025 – 2026</div><div><h3>President &amp; Founder, IEEE Solid-State Circuits Society Student Chapter</h3><p class="org">The University of Texas at Dallas</p><ul class="detail-list"><li>Developed a beginner VLSI course covering fabrication and the chip-design flow.</li><li>Guided 15 students through a digital-processor project involving RTL design and verification.</li></ul></div></div>
-  <div class="experience-entry"><div class="date">UT Dallas</div><div><h3>Member and Chapter Organizer, IEEE-HKN</h3><p class="org">Kappa Kappa Chapter, The University of Texas at Dallas</p><p>Helped restart the chapter and reopen its honor-society membership process, attracting more than 30 applicants in the first membership cycle after relaunch.</p></div></div>
-  <div class="experience-entry"><div class="date">2026</div><div><h3>Student Representative, IEEE-USA Congressional Visits Day</h3><p>Selected as the only UT System delegate representing Texas undergraduate engineering students. Met with a senator and staff from two House offices to advocate for engineering research funding.</p></div></div>
-  <h3 class="experience-subheading">Hackathons &amp; Competitions</h3>
-  <div class="experience-entry"><div class="date">2026</div><div><h3>Challenge Designer &amp; Judge</h3><p class="org">Hack@DAC | Hardware Security Competition</p><p>Helped design and evaluate hardware security challenges centered on discovering vulnerabilities in processor RTL.</p><ul class="detail-list"><li>Introduced intentional bugs into a processor core to create challenges for participants to identify and report.</li><li>Reviewed and scored more than 300 bug reports, assessing submissions and providing individual feedback.</li></ul></div></div>
-  <div class="experience-entry"><div class="date">2026</div><div><h3>Hardware Hackathon Organizer</h3><p class="org">HackUTD | Hardware Competition</p><p>Helped organize a hands-on hardware engineering competition for more than 30 participating teams.</p><ul class="detail-list"><li>Secured $5,000 in sponsorship to support the hardware hackathon.</li><li>Recruited judges and obtained equipment for participating teams.</li><li>Coordinated competition logistics and supported the judging and scoring process.</li></ul></div></div>
-</section>
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <dl class="skills">
-    <div><dt>Verification</dt><dd>RISC-V RTL, CSR/PMP, formal verification, model checking, SVA, simulation, FPGA fuzzing</dd></div>
-    <div><dt>Hardware &amp; tools</dt><dd>JasperGold, Cadence Virtuoso, HSPICE, WaveView, OpenROAD, VCS, DRC/LVS</dd></div>
-    <div><dt>Programming</dt><dd>Python, C/C++, Java, Verilog/SystemVerilog, VHDL</dd></div>
-  </dl>
+<section id="personal" class="personal-section">
+  <h2>Outside the lab</h2>
+  <article class="personal-story">
+    <h3>Flying</h3>
+    <p>I earned my Private Pilot Certificate at the age of 17, completing my student pilot training in under seven weeks. Aviation is one of my interests outside engineering.</p>
+  </article>
+  <article class="personal-story">
+    <h3>Endurance sports</h3>
+    <p>I'm currently training for an Ironman triathlon, balancing swimming, cycling and running alongside my research.</p>
+  </article>
+  <article class="personal-story">
+    <h3>IEEE-USA Congressional Visits Day</h3>
+    <p>In 2026, I traveled to Washington, D.C., as the only UT System delegate representing Texas undergraduate engineering students. I met with a senator and staff from two House offices to advocate for engineering research funding.</p>
+  </article>
 </section>
 </main>
 </div>
